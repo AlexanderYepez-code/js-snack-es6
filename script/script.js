@@ -3,11 +3,27 @@
 // Creare un array di oggetti:
 // Ogni oggetto descriverà una bici da corsa con le seguenti proprietà: nome e peso.
 // Stampare a schermo oppure in console la bici con peso minore.
+const biciclette = [
+  { nome: "Giant TCR Advanced SL", peso: 6.6 },
+  { nome: "Specialized Tarmac SL8", peso: 7.1 },
+  { nome: "Trek Emonda SLR", peso: 6.5 },
+  { nome: "Cannondale SuperSix EVO", peso: 7.4 },
+  { nome: "Pinarello Dogma F", peso: 6.9 },
+  { nome: "Canyon Aeroad CFR", peso: 7.2 },
+  { nome: "Bianchi Oltre XR4", peso: 6.8 },
+  { nome: "Scott Addict RC", peso: 7.0 }
+];
+let bicilettaMinore = biciclette[0];
+for(let i = 1; i<biciclette.length; i++){
+    console.log(i, biciclette);
+    if(biciclette[i].peso < bicilettaMinore.peso){
+        bicilettaMinore = biciclette[i];
+    }
+
+}
 
 
-
-
-
+console.log(`La bici più leggera è la ${bicilettaMinore.nome} con un peso di ${bicilettaMinore.peso} kg.`);
 
 
 
